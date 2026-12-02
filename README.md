@@ -1,4 +1,4 @@
-# Connecticut Voices for Children-- HR1 Tracker
+# Connecticut Voices for Children-- HR1 Dashboard
 
 CT Voices' SNAP and Medicaid dashboard comparing the most recent available month of enrollment data with July 2025. Includes official statewide totals, municipality data, estimated district allocations, HUSKY component trends, policy milestones, and SNAP recommendations.
 
