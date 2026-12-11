@@ -1,1 +1,1 @@
-window.REFRESH_STATUS={"checkedAt":"2026-11-16T13:40:58.408Z","lastSuccessfulSync":"2026-11-16T13:40:58.408Z","changed":true};
+window.REFRESH_STATUS={"checkedAt":"2026-12-11T14:49:19.789Z","lastSuccessfulSync":"2026-12-11T14:49:19.789Z","changed":true};
